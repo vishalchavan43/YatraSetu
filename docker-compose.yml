@@ -1,0 +1,56 @@
+services:
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-yatrasetu}
+      POSTGRES_USER: ${POSTGRES_USER:-yatrasetu}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    volumes:
+      - yatrasetu_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER:-yatrasetu} -d $${POSTGRES_DB:-yatrasetu}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      SPRING_PROFILES_ACTIVE: ${SPRING_PROFILES_ACTIVE:-prod}
+      SPRING_DATASOURCE_URL: jdbc:postgresql://db:5432/${POSTGRES_DB:-yatrasetu}
+      SPRING_DATASOURCE_USERNAME: ${POSTGRES_USER:-yatrasetu}
+      SPRING_DATASOURCE_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+      JWT_SECRET: ${JWT_SECRET:?Set a strong 64+ character JWT_SECRET in .env}
+      YATRASETU_SEED_SAMPLE_DATA: ${YATRASETU_SEED_SAMPLE_DATA:-false}
+      YATRASETU_ADMIN_EMAIL: ${YATRASETU_ADMIN_EMAIL:-}
+      YATRASETU_ADMIN_PASSWORD: ${YATRASETU_ADMIN_PASSWORD:-}
+      YATRASETU_ADMIN_NAME: ${YATRASETU_ADMIN_NAME:-Platform Administrator}
+      YATRASETU_MAIL_ENABLED: ${YATRASETU_MAIL_ENABLED:-false}
+      SPRING_MAIL_HOST: ${SPRING_MAIL_HOST:-}
+      SPRING_MAIL_PORT: ${SPRING_MAIL_PORT:-587}
+      SPRING_MAIL_USERNAME: ${SPRING_MAIL_USERNAME:-}
+      SPRING_MAIL_PASSWORD: ${SPRING_MAIL_PASSWORD:-}
+      AUTH_COOKIE_SECURE: ${AUTH_COOKIE_SECURE:-true}
+    expose:
+      - "8080"
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    depends_on:
+      backend:
+        condition: service_healthy
+    ports:
+      - "${APP_HTTP_PORT:-8088}:80"
+
+volumes:
+  yatrasetu_pgdata:

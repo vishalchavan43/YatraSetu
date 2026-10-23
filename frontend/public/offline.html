@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Offline — YatraSetu</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, sans-serif;
+        background: #fcfaf7;
+        color: #0f2137;
+        display: flex;
+        min-height: 100vh;
+        align-items: center;
+        justify-content: center;
+        padding: 1.5rem;
+      }
+      .card {
+        max-width: 28rem;
+        background: #ffffff;
+        border: 1px solid #e6e2da;
+        border-radius: 1rem;
+        padding: 2rem;
+        box-shadow: 0 4px 16px rgba(15, 33, 55, 0.06);
+      }
+      .pill {
+        display: inline-block;
+        background: #feecdc;
+        color: #853a0e;
+        font-size: 0.75rem;
+        font-weight: 700;
+        padding: 0.25rem 0.65rem;
+        border-radius: 999px;
+        margin-bottom: 0.75rem;
+      }
+      h1 {
+        font-size: 1.35rem;
+        margin: 0 0 0.75rem;
+      }
+      p {
+        color: #475569;
+        line-height: 1.55;
+        font-size: 0.95rem;
+      }
+      button {
+        margin-top: 1rem;
+        background: #c95c12;
+        color: #fff;
+        border: none;
+        padding: 0.7rem 1.2rem;
+        border-radius: 0.6rem;
+        font-weight: 600;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <span class="pill">Offline Mode</span>
+      <h1>You currently have no network connection</h1>
+      <p>
+        Previously opened public YatraSetu pages remain cached on this device. Creating groups, accepting invitations,
+        and syncing itinerary changes require an active internet connection.
+      </p>
+      <p><strong>Emergency tip:</strong> In India, you can dial <strong>112</strong> directly on cellular voice even without mobile data.</p>
+      <button onclick="window.location.reload()">Retry Connection</button>
+    </main>
+  </body>
+</html>

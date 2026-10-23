@@ -1,0 +1,14 @@
+# Local Development Profile Configuration
+# Sample data seeding is enabled ONLY in development and clearly marked with `is_sample_data = true`.
+yatrasetu:
+  environment: development
+  seed-sample-data: ${YATRASETU_SEED_SAMPLE_DATA:true}
+  bootstrap-admin:
+    email: ${YATRASETU_ADMIN_EMAIL:admin.dev@yatrasetu.local}
+    password: ${YATRASETU_ADMIN_PASSWORD:DevAdmin#Yatra2027!}
+    display-name: ${YATRASETU_ADMIN_NAME:Dev Platform Admin}
+  security:
+    cookie-secure: ${AUTH_COOKIE_SECURE:false}
+    cookie-same-site: ${AUTH_COOKIE_SAMESITE:Lax}
+    auth-rate-limit-per-minute: ${AUTH_RATE_LIMIT_PER_MINUTE:60}
+    invite-rate-limit-per-minute: ${INVITE_RATE_LIMIT_PER_MINUTE:30}

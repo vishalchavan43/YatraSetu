@@ -1,0 +1,21 @@
+spring:
+  datasource:
+    url: ${TEST_DATASOURCE_URL:jdbc:postgresql://127.0.0.1:5432/yatrasetu_test}
+    username: ${TEST_DATASOURCE_USERNAME:yatrasetu}
+    password: ${TEST_DATASOURCE_PASSWORD:yatrasetu_dev_password}
+  flyway:
+    clean-disabled: false
+
+yatrasetu:
+  environment: test
+  seed-sample-data: true
+  bootstrap-admin:
+    email: admin.test@yatrasetu.local
+    password: TestAdmin#Password2027!
+    display-name: Test Administrator
+  security:
+    jwt-secret: YatraSetuAutomatedIntegrationTestSigningKeyWithHighEntropy0123456789ABCDEF!
+    auth-rate-limit-per-minute: 500
+    invite-rate-limit-per-minute: 500
+  mail:
+    enabled: false
