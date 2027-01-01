@@ -1257,61 +1257,525 @@ export function ContactFeedbackPage() {
 }
 
 // 10. PRIVACY POLICY PAGE
+// export function PrivacyPolicyPage() {
+//   return (
+//     <div className="ys-container max-w-4xl py-10">
+//       <div className="ys-card p-6 sm:p-8 space-y-4 text-sm leading-relaxed text-slate-700">
+//         <span className="text-xs font-bold uppercase tracking-wider text-saffron-700">Review Draft — Update Organization Details Before Launch</span>
+//         <h1 className="text-3xl font-extrabold text-navy-900">Privacy Policy</h1>
+//         <p><strong>Effective Date:</strong> Pre-Launch Configuration Template</p>
+//         <h2 className="text-base font-bold text-navy-900">1. Data Minimization</h2>
+//         <p>
+//           YatraSetu collects only the minimum information required to operate your account and coordinate private pilgrimage groups: display name, email address, bcrypt-hashed password, language preference, and optional travel preparation notes you choose to enter.
+//         </p>
+//         <h2 className="text-base font-bold text-navy-900">2. Protection of Minors</h2>
+//         <p>
+//           YatraSetu does not require names, phone numbers, ages, or identity details of accompanying children. Group organizers track family headcount using anonymous numeric counts only.
+//         </p>
+//         <h2 className="text-base font-bold text-navy-900">3. Private Group Access & Optional Contact Sharing</h2>
+//         <p>
+//           Private groups are accessible only to invited participants. Your optional phone number is hidden unless you explicitly enable organizer sharing in your profile settings. Publicly shareable group summaries never include member emails, phone numbers, or invitation codes.
+//         </p>
+//         <h2 className="text-base font-bold text-navy-900">4. Location & Offline Caching</h2>
+//         <p>
+//           YatraSetu does not perform background or live GPS tracking. PWA caching stores only static assets and public directory pages; user-scoped offline checklist snapshots are wiped immediately upon sign-out.
+//         </p>
+//         <h2 className="text-base font-bold text-navy-900">5. Account Deletion</h2>
+//         <p>
+//           Signed-in users can permanently delete their account and scrub personal profile details at any time under <strong>Security & Account Settings</strong>.
+//         </p>
+//       </div>
+//     </div>
+//   );
+// }
+
+
 export function PrivacyPolicyPage() {
   return (
     <div className="ys-container max-w-4xl py-10">
-      <div className="ys-card p-6 sm:p-8 space-y-4 text-sm leading-relaxed text-slate-700">
-        <span className="text-xs font-bold uppercase tracking-wider text-saffron-700">Review Draft — Update Organization Details Before Launch</span>
-        <h1 className="text-3xl font-extrabold text-navy-900">Privacy Policy</h1>
-        <p><strong>Effective Date:</strong> Pre-Launch Configuration Template</p>
-        <h2 className="text-base font-bold text-navy-900">1. Data Minimization</h2>
+      <div className="ys-card p-6 sm:p-8 space-y-5 text-sm leading-relaxed text-slate-700">
+
+        <span className="text-xs font-bold uppercase tracking-wider text-emerald-700">
+          Privacy & Data Protection
+        </span>
+
+        <h1 className="text-3xl font-extrabold text-navy-900">
+          Privacy Policy
+        </h1>
+
         <p>
-          YatraSetu collects only the minimum information required to operate your account and coordinate private pilgrimage groups: display name, email address, bcrypt-hashed password, language preference, and optional travel preparation notes you choose to enter.
+          <strong>Last Updated:</strong> 30 December 2026
         </p>
-        <h2 className="text-base font-bold text-navy-900">2. Protection of Minors</h2>
+
         <p>
-          YatraSetu does not require names, phone numbers, ages, or identity details of accompanying children. Group organizers track family headcount using anonymous numeric counts only.
+          Welcome to <strong>YatraSetu</strong> — Your Journey, Connected.
+          YatraSetu is an independently developed digital platform designed
+          to help individuals, families and pilgrimage groups plan journeys
+          and coordinate their travel.
         </p>
-        <h2 className="text-base font-bold text-navy-900">3. Private Group Access & Optional Contact Sharing</h2>
+
         <p>
-          Private groups are accessible only to invited participants. Your optional phone number is hidden unless you explicitly enable organizer sharing in your profile settings. Publicly shareable group summaries never include member emails, phone numbers, or invitation codes.
+          YatraSetu is currently operated independently by an individual
+          developer. It is not a government platform and is not affiliated
+          with the Nashik–Trimbakeshwar Simhastha Kumbh Mela administration,
+          any government department, police authority or temple trust.
         </p>
-        <h2 className="text-base font-bold text-navy-900">4. Location & Offline Caching</h2>
+
+        <h2 className="text-base font-bold text-navy-900">
+          1. Information We May Collect
+        </h2>
+
         <p>
-          YatraSetu does not perform background or live GPS tracking. PWA caching stores only static assets and public directory pages; user-scoped offline checklist snapshots are wiped immediately upon sign-out.
+          Depending on the features you use, YatraSetu may collect or store:
         </p>
-        <h2 className="text-base font-bold text-navy-900">5. Account Deletion</h2>
+
+        <ul className="list-disc pl-5 space-y-1.5">
+          <li>
+            Account information, such as your name, email address and
+            password stored in protected, hashed form.
+          </li>
+          <li>
+            Profile information, such as language preference and optional
+            contact details.
+          </li>
+          <li>
+            Travel planning information, including trip dates, destinations,
+            group details, itineraries, checklists and meeting points.
+          </li>
+          <li>
+            Optional information you enter in travel notes, emergency
+            preparation notes or accessibility-related fields.
+          </li>
+          <li>
+            Feedback, bug reports and messages submitted through the
+            platform.
+          </li>
+          <li>
+            Technical information that may be processed by our hosting
+            providers, such as IP addresses, request logs and browser
+            information.
+          </li>
+        </ul>
+
         <p>
-          Signed-in users can permanently delete their account and scrub personal profile details at any time under <strong>Security & Account Settings</strong>.
+          Please avoid entering unnecessary sensitive personal information.
+          Do not enter passwords, financial details, identity document
+          numbers or detailed medical records into travel notes.
+        </p>
+
+        <h2 className="text-base font-bold text-navy-900">
+          2. How We Use Your Information
+        </h2>
+
+        <p>
+          Information is used to provide and maintain YatraSetu features,
+          including:
+        </p>
+
+        <ul className="list-disc pl-5 space-y-1.5">
+          <li>Creating and managing user accounts.</li>
+          <li>Supporting private group coordination and invitations.</li>
+          <li>Saving travel plans, itineraries and checklists.</li>
+          <li>Displaying information you choose to share with group members.</li>
+          <li>Responding to support requests and user feedback.</li>
+          <li>Maintaining platform security and investigating misuse.</li>
+          <li>Improving the reliability and usability of the platform.</li>
+        </ul>
+
+        <h2 className="text-base font-bold text-navy-900">
+          3. Private Groups and Shared Information
+        </h2>
+
+        <p>
+          Information added to a private group may be visible to its
+          authorized members, depending on their group permissions and
+          the features being used.
+        </p>
+
+        <p>
+          If you use a public group-sharing feature, the information
+          displayed in that shared summary may be accessible to anyone
+          who has the sharing link. Do not include private information
+          in content intended for public sharing.
+        </p>
+
+        <p>
+          Keep your group invitation links and codes private. Only share
+          them with people you intend to invite.
+        </p>
+
+        <h2 className="text-base font-bold text-navy-900">
+          4. Children's Information
+        </h2>
+
+        <p>
+          YatraSetu is intended for use by adults and does not need
+          children's names, identity documents or personal contact
+          information to coordinate family travel. Where possible,
+          use general headcounts instead of entering children's
+          personal information.
+        </p>
+
+        <p>
+          Parents and guardians should avoid submitting children's
+          personal information through optional notes or feedback.
+        </p>
+
+        <h2 className="text-base font-bold text-navy-900">
+          5. Location Information
+        </h2>
+
+        <p>
+          YatraSetu provides destination information, maps and meeting
+          point features. We do not intend to continuously track your
+          real-time physical location or perform background GPS tracking.
+          If a third-party mapping service is opened, its own privacy
+          policy and practices may apply.
+        </p>
+
+        <h2 className="text-base font-bold text-navy-900">
+          6. Cookies, Local Storage and Offline Features
+        </h2>
+
+        <p>
+          The application may use browser storage, authentication cookies
+          and service-worker caching to support login sessions, application
+          functionality and offline access to selected content.
+        </p>
+
+        <p>
+          Information stored by your browser may remain on your device
+          until it expires or is cleared. Signing out, clearing browser
+          data or uninstalling the application may affect locally stored
+          information.
+        </p>
+
+        <h2 className="text-base font-bold text-navy-900">
+          7. Third-Party Services
+        </h2>
+
+        <p>
+          YatraSetu may rely on third-party infrastructure providers,
+          such as hosting, database, mapping or email services, to
+          operate the platform.
+        </p>
+
+        <p>
+          Such providers may process information necessary to deliver
+          their services under their own terms and privacy policies.
+          We do not sell users' personal information.
+        </p>
+
+        <h2 className="text-base font-bold text-navy-900">
+          8. Advertising and Future Services
+        </h2>
+
+        <p>
+          YatraSetu's core features are currently intended to be available
+          free of charge. We may explore clearly identified advertising,
+          sponsorships or additional services in the future.
+        </p>
+
+        <p>
+          If new services introduce additional personal-data processing,
+          this Privacy Policy will be updated before those changes are
+          introduced, where required.
+        </p>
+
+        <h2 className="text-base font-bold text-navy-900">
+          9. Data Security and Retention
+        </h2>
+
+        <p>
+          Reasonable technical and organizational measures are intended
+          to protect information against unauthorized access, loss,
+          misuse or disclosure.
+        </p>
+
+        <p>
+          No online platform can guarantee absolute security. Information
+          may be retained for as long as necessary to operate the service,
+          meet applicable legal requirements, resolve disputes or protect
+          platform security.
+        </p>
+
+        <h2 className="text-base font-bold text-navy-900">
+          10. Your Privacy Requests
+        </h2>
+
+        <p>
+          You may contact the platform operator to request access to,
+          correction of or deletion of your personal information, or
+          to raise a privacy concern.
+        </p>
+
+        <p>
+          Some account-management options may also be available through
+          your account settings. Requests will be reviewed and handled
+          subject to applicable law and legitimate retention requirements.
+        </p>
+
+        <h2 className="text-base font-bold text-navy-900">
+          11. Changes to This Policy
+        </h2>
+
+        <p>
+          This Privacy Policy may be updated as YatraSetu develops,
+          introduces new features or changes its data practices.
+          The latest version will be published on this page with
+          an updated revision date.
+        </p>
+
+        <h2 className="text-base font-bold text-navy-900">
+          12. Contact and Privacy Questions
+        </h2>
+
+        <p>
+          For privacy questions, account-related requests or concerns
+          about how your information is handled, contact the independent
+          platform operator:
+        </p>
+
+        <div className="rounded-xl border border-sand-200 bg-sand-50 p-4">
+          <p>
+            <strong>Platform:</strong> YatraSetu
+          </p>
+          <p>
+            <strong>Operator:</strong> Independent individual developer
+          </p>
+          <p>
+            <strong>Email:</strong>{" "}
+            <a
+              href="mailto:yatrasetu.support@gmail.com"
+              className="font-semibold text-saffron-700 underline"
+            >
+              yatrasetu.support@gmail.com
+            </a>
+          </p>
+        </div>
+
+      </div>
+    </div>
+  );
+}
+
+
+// 11. TERMS OF SERVICE PAGE
+// export function TermsPage() {
+//   return (
+//     <div className="ys-container max-w-4xl py-10">
+//       <div className="ys-card p-6 sm:p-8 space-y-4 text-sm leading-relaxed text-slate-700">
+//         <span className="text-xs font-bold uppercase tracking-wider text-saffron-700">Review Draft — Update Legal Jurisdiction Before Launch</span>
+//         <h1 className="text-3xl font-extrabold text-navy-900">Terms of Service</h1>
+//         <h2 className="text-base font-bold text-navy-900">1. Independent Non-Governmental Platform</h2>
+//         <p>
+//           YatraSetu is an independent coordination utility and does not represent any government authority, Kumbh Mela administration, railway board, or temple trust. Always follow on-ground instructions from civil authorities and police personnel.
+//         </p>
+//         <h2 className="text-base font-bold text-navy-900">2. Free Core Coordination</h2>
+//         <p>
+//           Core pilgrimage planning, checklists, public safety references, and group coordination are provided free of charge.
+//         </p>
+//         <h2 className="text-base font-bold text-navy-900">3. Acceptable Use</h2>
+//         <p>
+//           Users may not publish misleading emergency instructions, impersonate officials, scrape private accounts, or abuse group invitations. Administrators reserve the right to suspend groups or accounts violating public safety.
+//         </p>
+//       </div>
+//     </div>
+//   );
+// }
+
+
+export function TermsPage() {
+  return (
+    <div className="ys-container max-w-4xl py-10">
+      <div className="ys-card p-6 sm:p-8 space-y-5 text-sm leading-relaxed text-slate-700">
+        <span className="text-xs font-bold uppercase tracking-wider text-emerald-700">
+          Terms & Conditions
+        </span>
+
+        <h1 className="text-3xl font-extrabold text-navy-900">
+          Terms of Service
+        </h1>
+
+        <p><strong>Last Updated:</strong> 30 December 2026</p>
+
+        <p>
+          Welcome to <strong>YatraSetu — Your Journey, Connected.</strong>
+          By accessing or using YatraSetu, you agree to these Terms of
+          Service. Please read them before using the platform.
+        </p>
+
+        <h2 className="text-base font-bold text-navy-900">
+          1. Independent Platform and No Government Affiliation
+        </h2>
+        <p>
+          YatraSetu is an independently developed and operated digital
+          platform. It is not an official government website or application
+          and is not affiliated with the Nashik–Trimbakeshwar Simhastha
+          Kumbh Mela administration, any government department, police
+          authority, railway authority or temple trust.
+        </p>
+
+        <h2 className="text-base font-bold text-navy-900">
+          2. Purpose of the Platform
+        </h2>
+        <p>
+          YatraSetu provides digital tools to help users plan pilgrimage
+          journeys, organize private groups, manage itineraries and
+          checklists, coordinate meeting points and access available
+          destination information.
+        </p>
+
+        <h2 className="text-base font-bold text-navy-900">
+          3. Eligibility and Account Responsibility
+        </h2>
+        <p>
+          You are responsible for providing accurate account information,
+          maintaining the confidentiality of your login credentials and
+          activities carried out through your account. Do not share your
+          password or allow unauthorized access to your account.
+        </p>
+
+        <h2 className="text-base font-bold text-navy-900">
+          4. Acceptable Use
+        </h2>
+        <p>You agree not to:</p>
+        <ul className="list-disc pl-6 space-y-2">
+          <li>Impersonate government officials, police personnel or other individuals.</li>
+          <li>Publish false, misleading or unverified emergency instructions.</li>
+          <li>Misuse group invitations, access another person's private information or attempt unauthorized access.</li>
+          <li>Upload unlawful, abusive, threatening or harmful content.</li>
+          <li>Disrupt the platform, misuse its services or attempt to compromise its security.</li>
+        </ul>
+
+        <h2 className="text-base font-bold text-navy-900">
+          5. Travel Information and Safety
+        </h2>
+        <p>
+          Information available on YatraSetu is provided for general
+          planning and coordination purposes. Routes, facilities,
+          transportation, accommodation, schedules and local arrangements
+          may change. We do not guarantee that all information is complete,
+          current or accurate.
+        </p>
+        <p>
+          Users must independently verify important travel information and
+          follow instructions issued by authorized local authorities.
+          YatraSetu is not an emergency response or dispatch service.
+          In India, call 112 for urgent emergency assistance.
+        </p>
+
+        <h2 className="text-base font-bold text-navy-900">
+          6. Groups and Shared Content
+        </h2>
+        <p>
+          Group organizers and members are responsible for the information
+          they submit and share. Keep private invitation links and codes
+          confidential. If you use a public sharing feature, information
+          included in that shared summary may be accessible to people who
+          have its link.
+        </p>
+
+        <h2 className="text-base font-bold text-navy-900">
+          7. Availability and Changes
+        </h2>
+        <p>
+          We aim to keep YatraSetu available and functional, but uninterrupted
+          access cannot be guaranteed. Features may be modified, temporarily
+          unavailable or discontinued for maintenance, security or other
+          operational reasons.
+        </p>
+
+        <h2 className="text-base font-bold text-navy-900">
+          8. Free Features and Future Services
+        </h2>
+        <p>
+          Core platform features are currently intended to be available
+          free of charge. We may introduce clearly identified advertisements,
+          sponsorships or additional services in the future. Any applicable
+          charges will be communicated before a paid service is used.
+        </p>
+
+        <h2 className="text-base font-bold text-navy-900">
+          9. Intellectual Property
+        </h2>
+        <p>
+          The YatraSetu name, branding, platform design and original
+          platform content belong to their respective owners. You may not
+          copy, reproduce or commercially exploit platform materials
+          without appropriate permission. You retain responsibility for
+          content you submit and must have the right to share it.
+        </p>
+
+        <h2 className="text-base font-bold text-navy-900">
+          10. Limitation of Responsibility
+        </h2>
+        <p>
+          To the extent permitted by applicable law, YatraSetu and its
+          independent operator are not responsible for travel disruptions,
+          third-party services, inaccurate user-submitted information or
+          decisions made solely on the basis of information displayed
+          through the platform. Nothing in these terms excludes liability
+          that cannot legally be excluded.
+        </p>
+
+        <h2 className="text-base font-bold text-navy-900">
+          11. Suspension and Termination
+        </h2>
+        <p>
+          Access may be restricted or suspended where necessary to protect
+          users, platform security or the integrity of the service,
+          including in cases of misuse or violation of these terms.
+        </p>
+
+        <h2 className="text-base font-bold text-navy-900">
+          12. Privacy
+        </h2>
+        <p>
+          Your use of personal information is described in our Privacy
+          Policy. By using YatraSetu, you acknowledge that you should
+          review that policy before submitting personal information.
+        </p>
+
+        <h2 className="text-base font-bold text-navy-900">
+          13. Applicable Law
+        </h2>
+        <p>
+          These terms are intended to be governed by the applicable laws
+          of India, subject to applicable legal requirements and the
+          jurisdiction of competent courts.
+        </p>
+
+        <h2 className="text-base font-bold text-navy-900">
+          14. Changes to These Terms
+        </h2>
+        <p>
+          These terms may be updated as the platform develops. The latest
+          version and revision date will be published on this page.
+          Continued use after an update will be subject to applicable law.
+        </p>
+
+        <h2 className="text-base font-bold text-navy-900">
+          15. Contact
+        </h2>
+        <p>
+          For questions about these terms, contact the independent
+          YatraSetu operator:
+        </p>
+        <p>
+          <strong>Email:</strong>{" "}
+          <a
+            href="mailto:yatrasetu.support@gmail.com"
+            className="font-semibold text-emerald-700 underline"
+          >
+            yatrasetu.support@gmail.com
+          </a>
         </p>
       </div>
     </div>
   );
 }
 
-// 11. TERMS OF SERVICE PAGE
-export function TermsPage() {
-  return (
-    <div className="ys-container max-w-4xl py-10">
-      <div className="ys-card p-6 sm:p-8 space-y-4 text-sm leading-relaxed text-slate-700">
-        <span className="text-xs font-bold uppercase tracking-wider text-saffron-700">Review Draft — Update Legal Jurisdiction Before Launch</span>
-        <h1 className="text-3xl font-extrabold text-navy-900">Terms of Service</h1>
-        <h2 className="text-base font-bold text-navy-900">1. Independent Non-Governmental Platform</h2>
-        <p>
-          YatraSetu is an independent coordination utility and does not represent any government authority, Kumbh Mela administration, railway board, or temple trust. Always follow on-ground instructions from civil authorities and police personnel.
-        </p>
-        <h2 className="text-base font-bold text-navy-900">2. Free Core Coordination</h2>
-        <p>
-          Core pilgrimage planning, checklists, public safety references, and group coordination are provided free of charge.
-        </p>
-        <h2 className="text-base font-bold text-navy-900">3. Acceptable Use</h2>
-        <p>
-          Users may not publish misleading emergency instructions, impersonate officials, scrape private accounts, or abuse group invitations. Administrators reserve the right to suspend groups or accounts violating public safety.
-        </p>
-      </div>
-    </div>
-  );
-}
 
 // 12. PUBLIC SANITIZED SHAREABLE GROUP SUMMARY PAGE
 export function PublicSharedGroupPage() {

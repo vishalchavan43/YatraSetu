@@ -33,3 +33,6 @@ Thumbs.db
 
 .npmrc
 .sudo_as_admin_successful
+
+# TypeScript generated build information
+frontend/tsconfig.tsbuildinfo
